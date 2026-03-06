@@ -89,7 +89,7 @@ const PopupEditUser = ({ setIsShowPopUp, handleSubmit, onSubmit, register, error
                         <button
                             type="submit"
                             disabled={loading}
-                            className="w-1/2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-400 text-white font-bold py-3 rounded-xl transition-all shadow-md flex justify-center items-center gap-2"
+                            className="w-1/2 bg-red-600 hover:bg-red-600 disabled:bg-red-600 text-white font-bold py-3 rounded-xl transition-all shadow-md flex justify-center items-center gap-2"
                         >
                             {loading ? <Activity className="animate-spin" size={20} /> : <><Save size={20} /> Guardar Cambios</>}
                         </button>

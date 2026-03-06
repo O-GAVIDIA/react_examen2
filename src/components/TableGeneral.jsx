@@ -3,12 +3,12 @@ const TableGeneral = ({ data, tableType }) => {
     return (
         <table className="w-full border-collapse text-left">
             <thead>
-                <tr className={`border-b border-slate-500 text-slate-600 ${tableType === "panelAdmin" && "bg-slate-900 text-white"}`}>
+                <tr className={`border-b border-red-600 text-slate-600 ${tableType === "panelAdmin" && "bg-red-600 text-white"}`}>
                     {
                         tableType === "panelAdmin" &&
                         <th className="p-4 font-bold tetx-sm text-left">Cliente(Email)</th>
                     }
-                    <th className="p-4 font-bold tetx-sm">Producto</th>
+                    <th className="p-4 font-bold tetx-sm">Pelicula</th>
                     <th className="p-4 font-bold tetx-sm">Fecha de Transacción</th>
                     <th className="p-4 font-bold tetx-sm text-right">Monto Total</th>
                 </tr>

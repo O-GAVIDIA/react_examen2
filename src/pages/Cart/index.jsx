@@ -68,8 +68,8 @@ const Cart = () => {
                 <div className="bg-white rounded-3xl p-16 shadow-sm border border-slate-200">
                     <ShoppingCart size={80} className="mx-auto text-slate-200 mb-6" />
                     <h2 className="text-3xl font-bold text-slate-800 mb-4">Tu carrito está vacío</h2>
-                    <p className="text-slate-500 mb-8">¡Hay miles de productos esperando por ti!</p>
-                    <Link to="/products" className="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-xl transition-colors shadow-md">
+                    <p className="text-slate-500 mb-8">¡Hay miles de peliculas esperando por ti!</p>
+                    <Link to="/products" className="bg-red-600 hover:bg-red-600 text-white font-bold py-3 px-8 rounded-xl transition-colors shadow-md">
                         Volver al Catálogo
                     </Link>
                 </div>

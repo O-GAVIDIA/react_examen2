@@ -17,7 +17,7 @@ const CardUser = ({ user, setIsShowPopUp }) => {
                     />
                     <button
                         onClick={() => setIsShowPopUp(true)}
-                        className="bg-slate-900 hover:bg-indigo-600 text-white font-bold py-2.5 px-6 rounded-xl transition-colors flex items-center gap-2 shadow-sm"
+                        className="bg-red-600 hover:bg-red-600 text-white font-bold py-2.5 px-6 rounded-xl transition-colors flex items-center gap-2 shadow-sm"
                     >
                         <Edit size={18} /> Editar Perfil
                     </button>

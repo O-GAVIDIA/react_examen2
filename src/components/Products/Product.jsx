@@ -13,7 +13,6 @@ const style = {
     transform: 'translate(-50%, -50%)',
     width: 450,
     bgcolor: 'background.paper',
-    // border: '1px solid #000',
     borderRadius: "20px",
     boxShadow: 24,
     p: 4,
@@ -98,7 +97,7 @@ const Product = ({ item, handlePopup, hadnleProduct, addToCart }) => {
             <div className="flex flex-col gap-1 px-3">
                 <div className={`grid ${hasRole(["admin"]) ? "grid-cols-3" : "grid-cols-2"} items-center gap-1`}>
                     <button
-                        className="text-white bg-slate-900 flex gap-1 items-center justify-center px-4 py-2 rounded-md font-bold w-full hover:bg-slate-950 cursor-pointer h-9"
+                        className="text-white bg-red-600 flex gap-1 items-center justify-center px-4 py-2 rounded-md font-bold w-full hover:bg-red-600 cursor-pointer h-9"
                         onClick={() => {
                             handlePopup(true)
                             hadnleProduct(item)
@@ -111,7 +110,7 @@ const Product = ({ item, handlePopup, hadnleProduct, addToCart }) => {
                     </button>
                     <button
                         onClick={() => addToCart(item)}
-                        className="text-white bg-slate-900 flex gap-2 items-center justify-center px-4 py-2 rounded-md font-bold w-full hover:bg-slate-950 cursor-pointer h-9"
+                        className="text-white bg-red-600 flex gap-2 items-center justify-center px-4 py-2 rounded-md font-bold w-full hover:bg-red-600 cursor-pointer h-9"
                     >
                         <ShoppingCart
                             className="text-white -mt-[0.20rem]"
@@ -156,7 +155,7 @@ const Product = ({ item, handlePopup, hadnleProduct, addToCart }) => {
                                 className="p-6 space-y-4"
                             >
                                 <div>
-                                    <label className="block text-sm font-bold text-slate-700 mb-1">Nombre de Producto</label>
+                                    <label className="block text-sm font-bold text-slate-700 mb-1">Nombre de la Pelicula</label>
                                     <input
                                         type="text"
                                         className="w-full px-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:bg-white outline-none"
@@ -178,7 +177,7 @@ const Product = ({ item, handlePopup, hadnleProduct, addToCart }) => {
                                 </div>
 
                                 <div>
-                                    <label className="block text-sm font-bold text-slate-700 mb-1">Descripción del Producto</label>
+                                    <label className="block text-sm font-bold text-slate-700 mb-1">Descripción de la Pelicula</label>
                                     <textarea
                                         type="text"
                                         rows={5}
@@ -197,7 +196,7 @@ const Product = ({ item, handlePopup, hadnleProduct, addToCart }) => {
                                 </div>
 
                                 <div>
-                                    <label className="block text-sm font-bold text-slate-700 mb-1">Precio de Producto</label>
+                                    <label className="block text-sm font-bold text-slate-700 mb-1">Precio de la Pelicula</label>
                                     <input
                                         // type="number"
                                         className="w-full px-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:bg-white outline-none transition-all"
@@ -220,7 +219,7 @@ const Product = ({ item, handlePopup, hadnleProduct, addToCart }) => {
                                 </div>
 
                                 <div>
-                                    <label className="block text-sm font-bold text-slate-700 mb-1">URL de Foto de Producto</label>
+                                    <label className="block text-sm font-bold text-slate-700 mb-1">URL de Foto de la Pelicula</label>
                                     <input
                                         type="text"
                                         placeholder="link de imagen"
@@ -249,7 +248,7 @@ const Product = ({ item, handlePopup, hadnleProduct, addToCart }) => {
                                     <button
                                         type="submit"
                                         disabled={loading}
-                                        className="w-1/2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-400 text-white font-bold py-3 rounded-xl transition-all shadow-md flex justify-center items-center gap-2"
+                                        className="w-1/2 bg-red-600 hover:bg-red-600 disabled:bg-red-600 text-white font-bold py-3 rounded-xl transition-all shadow-md flex justify-center items-center gap-2"
                                     >
                                         {loading ? <Activity className="animate-spin" size={20} /> : <><Save size={20} /> Guardar Cambios</>}
                                     </button>

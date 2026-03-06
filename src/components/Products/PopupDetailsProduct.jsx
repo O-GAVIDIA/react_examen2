@@ -39,7 +39,7 @@ const PopupDetailsProduct = ({ product, handlePopup, hadnleProduct, addToCart })
 
                     <button
                         onClick={() => addToCart(product)}
-                        className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg hover:shadow-indigo-500/30 flex justify-center items-center gap-2 cursor-pointer"
+                        className="w-full bg-red-600 hover:bg-red-600 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg hover:shadow-indigo-500/30 flex justify-center items-center gap-2 cursor-pointer"
                     >
                         <ShoppingCart size={20} /> Añadir al Carrito
                     </button>

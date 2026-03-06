@@ -11,7 +11,8 @@ export const useAppStore = create(
             isLoading: false,
             error: null,
             cart: [],
-            apiUrl: "https://f6280e940fffd701.mokky.dev",
+            apiUrl: "https://a6751159a81414c8.mokky.dev",
+           //  apiUrl: "https://f6280e940fffd701.mokky.dev",
             login: async (email, password) => {
                 try {
                     set({
@@ -21,11 +22,20 @@ export const useAppStore = create(
 
                     console.log("respuesta: ", respuesta)
 
-                    if (respuesta?.data?.length > 0) {
+                   if (respuesta?.data?.length > 0) {
                         set({
                             user: respuesta?.data?.[0]
                         })
                     }
+                    else {
+                        Swal.fire({
+                            title: 'Error',
+                            text: "Error al iniciar sesión, verifique sus credenciales",
+                            icon: 'error',
+                            confirmButtonColor: '#E50914'
+                        })
+                    }
+
                 }
                 catch (err) {
                     console.log("err: ", err)

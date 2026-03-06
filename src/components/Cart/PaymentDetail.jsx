@@ -25,7 +25,7 @@ const PaymentDetail = ({ cart, totalAmount, handleCheckout, isCheckingOut }) => 
                 <button
                     onClick={handleCheckout}
                     disabled={isCheckingOut}
-                    className="w-full bg-indigo-600 hover:bg-indigo-500 disabled:bg-slate-700 disabled:cursor-not-allowed text-white font-bold py-4 rounded-xl transition-all shadow-lg hover:shadow-indigo-500/25 flex justify-center items-center gap-2 text-lg cursor-pointer"
+                    className="w-full bg-red-600 hover:bg-red-600 disabled:bg-red-600 disabled:cursor-not-allowed text-white font-bold py-4 rounded-xl transition-all shadow-lg hover:shadow-indigo-500/25 flex justify-center items-center gap-2 text-lg cursor-pointer"
                 >
                     {isCheckingOut ? <Activity className="animate-spin" /> : <><CreditCard /> Proceder al Pago</>}
                 </button>

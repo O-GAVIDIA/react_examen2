@@ -41,11 +41,11 @@ const LoginForm = ({ handleSubmit, email, setEmail, password, setPassword, isLoa
                 <button
                     type="submit"
                     disabled={isLoading}
-                    className="w-full mt-6 bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-lg flex justify-center items-center h-12 disabled:bg-slate-400 cursor-pointer"
+                    className="w-full mt-6 bg-red-600 hover:bg-red-600 text-white font-bold py-3 px-4 rounded-lg flex justify-center items-center h-12 disabled:bg-red-600 cursor-pointer"
                 >
                     {
                         isLoading ?
-                            <Activity className="h-5 w-5 text-indigo-600 animate-spin" />
+                            <Activity className="h-5 w-5 text-red-600 animate-spin" />
                             :
                             'Entrar a la tienda'
                     }
